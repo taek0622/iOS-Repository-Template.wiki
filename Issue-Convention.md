@@ -10,4 +10,4 @@
 
 - Project 추가 후에는 진행 상황에 따라 `Backlog`, `Todo`, `In Progress`, `Done`으로 변경한다.
 
--> Issue Template의 세분화가 필요
+-> Issue Template의 세분화 및 개선 필요
